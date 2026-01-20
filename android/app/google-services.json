@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "551328817319",
+    "project_id": "grocery-app-fffc2",
+    "storage_bucket": "grocery-app-fffc2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:551328817319:android:4bf70cef4d318c76edbb82",
+        "android_client_info": {
+          "package_name": "com.viprata.vavfoods"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD8Sbliz8OdxW5NrIvMVWvxPMTBgoTtL_k"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
